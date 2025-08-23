@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "admin@admin.com",       
+    "password": "admin",       
+    "database": "mock_interview", 
+    "host": "db",                 
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "test": {
+    "username": "admin@admin.com",
+    "password": "admin",
+    "database": "mock_interview_test",
+    "host": "db",
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "production": {
+    "username": "admin@admin.com",
+    "password": "admin", 
+    "database": "mock_interview_prod",
+    "host": "db",
+    "dialect": "postgres",
+    "port": 5432
+  }
+}
